@@ -1,0 +1,23 @@
+{
+  "rest_seconds": 6,
+  "camera": 0,
+  "show_demo": true,
+  "demo_seconds": 6,
+  "fullscreen": true,
+  "pause_media_on_start": true,
+  "quit_presses": 3,
+  "form_feedback": {
+    "enabled": true,
+    "auto": true,
+    "auto_seconds": 10
+  },
+  "exercises": [
+    { "name": "sit_to_stand", "reps": 5 },
+    { "name": "jumping_jacks", "reps": 5 },
+    { "name": "pushups", "reps": 2 },
+    { "name": "squats", "reps": 2 },
+    { "name": "situps", "reps": 2 },
+    { "name": "arm_raises", "reps": 3 }
+    
+  ]
+}
